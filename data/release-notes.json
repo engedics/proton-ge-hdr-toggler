@@ -1,5 +1,17 @@
 [
   {
+    "version": "11-16-20261127",
+    "date": "2026-12-01",
+    "paragraphs": [
+      "Proton-GE updated from GE-Proton11-15 to GE-Proton11-16."
+    ],
+    "catalog_changes": [
+      "No HDR game list changes."
+    ],
+    "proton_notes": "Changes since GE-Proton11-15.\r\n\r\n## Component Updates\r\n\r\n- DXVK updated to v3.2-11 (`a541938e`) and vkd3d-proton to `020fc944`. Both now carry the upstream dxbc-spirv fix for the shader miscompiles introduced in 11-15 (megathread: #1044); the affected games are listed under Rendering and HDR.\r\n- vkd3d-proton also picks up upstream buffer and resource state fixes.\r\n- The local dxbc-spirv cherry-picks from 11-15 are dropped in favour of the upstream commits.\r\n\r\n## Controllers\r\n\r\n- Fixed `winedevice.exe` crashing and no controller being detected in FINAL FANTASY XIV since 11-15 (#1053).\r\n- Games notice a replugged controller again; this broke in 11-15 (#1053).\r\n- FINAL FANTASY XIV: a DualSense was listed but gave no input in a prefix that had run with `PROTON_PREFER_SDL=1` before (#1055).\r\n- The joystick that some keyboards with analog keys expose (for example Keychron HE boards) is now ignored. It took XInput slot 0, and games switched to it when the real controller was unplugged. Set `PROTON_ENABLE_KEYBOARD_GAMEPADS=1` to keep it.\r\n- Fixed force feedback effect offsets in DirectInput: WRC 8 with Fanatec wheel bases (#928, by Matthias Gorzellik).\r\n\r\n## Wayland and Windowing\r\n\r\n- Wine-Wayland: NieR:Automata no longer minimizes itself in fullscreen mode on KDE; regression from 11-13 (#1035).\r\n- Wine-Wayland: a fullscreen state chosen by the compositor (key binding, window menu) is no longer undone. Battle.net dropped out of fullscreen on the first Hyprland toggle (#1059).\r\n- Wine-Wayland: a fullscreen window that is minimized and restored no longer comes back as a 160x31 strip on GNOME before 48.7 (#1041, by Jason Eggleston).\r\n- Wine-Wayland: windows maximized by the compositor get the size of their configure; they were cut off on GNOME and Hyprland and not shown on cage (#1043, by Jason Eggleston).\r\n- Wine-Wayland: the first OpenGL frame of a window is no longer black (#1042, by Jason Eggleston).\r\n- Wine-Wayland: Age of Wonders no longer hides its window on Alt+Tab.\r\n- Wine-Wayland: Return to Krondor shows its title screen and menu again, without the light strip below its videos (#1028).\r\n- Assassin's Creed Odyssey on Wine-Wayland no longer creates a 300 MB window surface while switching modes, which ended the session on wlroots compositors using the Vulkan renderer.\r\n- X11 on wlroots compositors (labwc, Sway and others): Assassin's Creed Odyssey now goes fullscreen instead of sitting under the panel, and programs can minimize and restore their own windows.\r\n- X11: fixed the mouse cursor offset while the pointer is clipped on Xwayland; regression from 11-15 (#1039).\r\n\r\n## Video Playback\r\n\r\n- Return to Krondor: the intro videos play again instead of a black screen with audio; regression from 11-15 (#1028).\r\n\r\n## Rendering and HDR\r\n\r\n- Fixed the broken shaders from 11-15 (dxbc-spirv, #1044) in Direct3D 9/10/11 and Direct3D 12 games:\r\n  - World of Warships: black water and ships (#1029)\r\n  - Assassin's Creed Odyssey: broken character models (#1030)\r\n  - World of Warcraft: broken fonts (#1032)\r\n  - Death Stranding Director's Cut: black, unreadable scene (#1033)\r\n  - Quake Champions: invisible rockets, trails and explosions (#1038)\r\n  - Genshin Impact: flickering and misplaced bushes (#1040)\r\n  - Sonic Racing CrossWorlds: missing images in game modes (#1048)\r\n  - Deadlock: blue models (#1051)\r\n  - The Talos Principle 2: partially black screen (#1054)\r\n  - Elite Dangerous: graphical errors, flat screen and VR (#1058)\r\n  - Warframe: items without textures or invisible (#1060)\r\n  - Kingdom Come: Deliverance: purple colours (#1061)\r\n  - Zenless Zone Zero: flickering environment (reported in #1044)\r\n- If a game still looks wrong after updating, clear its shader caches once: the Steam shader cache for the game, the driver cache (`~/.cache/nvidia` on NVIDIA) and any `vkd3d-proton.cache` in the game folder.\r\n- D7VK: Peggle Deluxe no longer shows an enlarged top-left part of the game on widescreen monitors; regression from 11-14, when D7VK became the default for 32-bit DirectDraw (#1056). Reported upstream as WinterSnowfall/d7vk#278.\r\n- FSR 4: the model can be selected with `FSR4_MODEL` (or `PROTON_FSR4_MODEL`) set to `fp8`, `int8`, `int8_lite` or `int8_rdna2`, for example `PROTON_FSR4_UPGRADE=1 FSR4_MODEL=int8`. `int8_lite` needs an FSR 4.1.2 or newer `amdxcffx64.dll` (#874, patch by Noel Knubel from proton-cachyos).\r\n\r\n## Protonfixes\r\n\r\n- Black Desert (582660): with `NOSTEAM=1` the launcher's missing `PASupport.dll` is fetched so that auto-login and saved credentials work; without it the library is disabled.\r\n\r\n## Other Changes\r\n\r\n- AION 2 no longer exits after its splash screen on kernels that report breakpoint traps without a trap number (#1052).\r\n- The EA app no longer hangs on \"Connecting to the EA app\"; regression from 11-15 (#1031).\r\n- The FINAL FANTASY XIV launcher keeps the saved Square Enix ID between starts (cookies that only carry `Max-Age` were dropped).\r\n- File dialogs suggest matching file names while typing in the File name box (#1045, by Vladyslav Karpenko).",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-16"
+  },
+  {
     "version": "11-15-20261127",
     "date": "2026-11-29",
     "paragraphs": [
@@ -67,18 +79,6 @@
       "Added: Sonic X Shadow Generations (Steam 2909790; HDR: hackable).",
       "Added: Sonic X Shadow Generations (Steam 2983600; HDR: hackable).",
       "Added: Sonic X Shadow Generations (Steam 2999160; HDR: hackable)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-12"
-  },
-  {
-    "version": "11-12-20261119",
-    "date": "2026-11-19",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-12)."
-    ],
-    "catalog_changes": [
-      "Renamed: The Apartment (2026) → The Apartment (2027) (Steam 4333430)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-12"
