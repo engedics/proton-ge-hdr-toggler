@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 665,
+  "source_rows": 668,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -77,6 +77,10 @@
       "title": "Medal of Honor: Airborne",
       "hdr": "hackable"
     },
+    "24980": {
+      "title": "Mass Effect 2",
+      "hdr": "hackable"
+    },
     "28050": {
       "title": "Deus Ex: Human Revolution",
       "hdr": "hackable"
@@ -103,6 +107,14 @@
     },
     "33362": {
       "title": "Assassin's Creed II",
+      "hdr": "hackable"
+    },
+    "39500": {
+      "title": "Gothic 3",
+      "hdr": "true"
+    },
+    "47760": {
+      "title": "Mass Effect 2",
       "hdr": "hackable"
     },
     "48173": {
@@ -1304,6 +1316,10 @@
     "898570": {
       "title": "Ni no Kuni II: Revenant Kingdom",
       "hdr": "limited"
+    },
+    "901242": {
+      "title": "Mass Effect 2",
+      "hdr": "hackable"
     },
     "906200": {
       "title": "Tunche",
@@ -3961,6 +3977,10 @@
       "title": "Ad Infinitum",
       "hdr": "true"
     },
+    "2362420": {
+      "title": "Mass Effect 2",
+      "hdr": "hackable"
+    },
     "2369390": {
       "title": "Far Cry 6",
       "hdr": "limited"
@@ -4236,6 +4256,10 @@
     "2556250": {
       "title": "Bzzzt",
       "hdr": "true"
+    },
+    "2556990": {
+      "title": "Beyond Good & Evil: 20th Anniversary Edition",
+      "hdr": "hackable"
     },
     "2561520": {
       "title": "Sniper Elite: Resistance",
