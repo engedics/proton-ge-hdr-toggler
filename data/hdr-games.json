@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 668,
+  "source_rows": 673,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -125,6 +125,86 @@
       "title": "Assassin's Creed: Brotherhood",
       "hdr": "hackable"
     },
+    "55230": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55380": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55381": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55382": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55385": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55386": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55387": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55388": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55389": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55390": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55391": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55392": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55393": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55394": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55395": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55396": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55397": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55398": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55399": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
+    "55400": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
     "58597": {
       "title": "Final Fantasy Tactics - The Ivalice Chronicles",
       "hdr": "limited"
@@ -155,6 +235,10 @@
     },
     "203140": {
       "title": "Hitman: Absolution",
+      "hdr": "hackable"
+    },
+    "206420": {
+      "title": "Saints Row IV",
       "hdr": "hackable"
     },
     "206783": {
@@ -193,6 +277,10 @@
       "title": "Deus Ex: Human Revolution - Director's Cut",
       "hdr": "hackable"
     },
+    "238302": {
+      "title": "Saints Row IV",
+      "hdr": "hackable"
+    },
     "238960": {
       "title": "Path of Exile",
       "hdr": "true"
@@ -203,6 +291,10 @@
     },
     "239720": {
       "title": "Pac-Man and the Ghostly Adventures",
+      "hdr": "hackable"
+    },
+    "247307": {
+      "title": "Saints Row IV",
       "hdr": "hackable"
     },
     "252330": {
@@ -281,6 +373,10 @@
       "title": "The Witcher 3: Wild Hunt",
       "hdr": "true"
     },
+    "301910": {
+      "title": "Saints Row: Gat out of Hell",
+      "hdr": "hackable"
+    },
     "304390": {
       "title": "For Honor",
       "hdr": "true"
@@ -316,6 +412,10 @@
     "312670": {
       "title": "Strange Brigade",
       "hdr": "true"
+    },
+    "314580": {
+      "title": "Saints Row IV",
+      "hdr": "hackable"
     },
     "315210": {
       "title": "Suicide Squad: Kill the Justice League",
@@ -1321,6 +1421,10 @@
       "title": "Mass Effect 2",
       "hdr": "hackable"
     },
+    "901805": {
+      "title": "Saints Row: The Third",
+      "hdr": "hackable"
+    },
     "906200": {
       "title": "Tunche",
       "hdr": "always on"
@@ -2104,6 +2208,10 @@
     "1238000": {
       "title": "Mass Effect: Andromeda",
       "hdr": "true"
+    },
+    "1238020": {
+      "title": "Mass Effect 3",
+      "hdr": "hackable"
     },
     "1238080": {
       "title": "Burnout Paradise Remastered",
@@ -6147,6 +6255,10 @@
     },
     "4084230": {
       "title": "Tormented Souls 2",
+      "hdr": "true"
+    },
+    "4084710": {
+      "title": "Rayman Legends Retold",
       "hdr": "true"
     },
     "4095380": {
