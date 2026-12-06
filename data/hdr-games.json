@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 673,
+  "source_rows": 678,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -59,6 +59,10 @@
     },
     "9040": {
       "title": "Quake",
+      "hdr": "hackable"
+    },
+    "17410": {
+      "title": "Mirror's Edge",
       "hdr": "hackable"
     },
     "17460": {
@@ -712,6 +716,10 @@
     "458430": {
       "title": "Steel Seed",
       "hdr": "true"
+    },
+    "460790": {
+      "title": "Bayonetta",
+      "hdr": "hackable"
     },
     "460810": {
       "title": "Vanquish",
@@ -6353,6 +6361,10 @@
       "title": "Nioh 3",
       "hdr": "true"
     },
+    "4200960": {
+      "title": "Thief: The Dark Project Remastered",
+      "hdr": "hackable"
+    },
     "4213570": {
       "title": "Skate Story",
       "hdr": "true"
@@ -6764,6 +6776,14 @@
     "5283790": {
       "title": "007 First Light",
       "hdr": "true"
+    },
+    "5407730": {
+      "title": "Thief: The Dark Project Remastered",
+      "hdr": "hackable"
+    },
+    "5497820": {
+      "title": "Thief: The Dark Project Remastered",
+      "hdr": "hackable"
     }
   }
 }
