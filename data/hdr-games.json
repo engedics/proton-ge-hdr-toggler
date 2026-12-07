@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 678,
+  "source_rows": 671,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -59,10 +59,6 @@
     },
     "9040": {
       "title": "Quake",
-      "hdr": "hackable"
-    },
-    "17410": {
-      "title": "Mirror's Edge",
       "hdr": "hackable"
     },
     "17460": {
@@ -129,86 +125,6 @@
       "title": "Assassin's Creed: Brotherhood",
       "hdr": "hackable"
     },
-    "55230": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55380": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55381": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55382": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55385": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55386": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55387": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55388": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55389": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55390": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55391": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55392": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55393": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55394": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55395": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55396": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55397": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55398": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55399": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
-    "55400": {
-      "title": "Saints Row: The Third",
-      "hdr": "hackable"
-    },
     "58597": {
       "title": "Final Fantasy Tactics - The Ivalice Chronicles",
       "hdr": "limited"
@@ -239,10 +155,6 @@
     },
     "203140": {
       "title": "Hitman: Absolution",
-      "hdr": "hackable"
-    },
-    "206420": {
-      "title": "Saints Row IV",
       "hdr": "hackable"
     },
     "206783": {
@@ -277,14 +189,6 @@
       "title": "Hitman",
       "hdr": "true"
     },
-    "238010": {
-      "title": "Deus Ex: Human Revolution - Director's Cut",
-      "hdr": "hackable"
-    },
-    "238302": {
-      "title": "Saints Row IV",
-      "hdr": "hackable"
-    },
     "238960": {
       "title": "Path of Exile",
       "hdr": "true"
@@ -295,10 +199,6 @@
     },
     "239720": {
       "title": "Pac-Man and the Ghostly Adventures",
-      "hdr": "hackable"
-    },
-    "247307": {
-      "title": "Saints Row IV",
       "hdr": "hackable"
     },
     "252330": {
@@ -377,10 +277,6 @@
       "title": "The Witcher 3: Wild Hunt",
       "hdr": "true"
     },
-    "301910": {
-      "title": "Saints Row: Gat out of Hell",
-      "hdr": "hackable"
-    },
     "304390": {
       "title": "For Honor",
       "hdr": "true"
@@ -416,10 +312,6 @@
     "312670": {
       "title": "Strange Brigade",
       "hdr": "true"
-    },
-    "314580": {
-      "title": "Saints Row IV",
-      "hdr": "hackable"
     },
     "315210": {
       "title": "Suicide Squad: Kill the Justice League",
@@ -648,6 +540,10 @@
     "418370": {
       "title": "Resident Evil 7: Biohazard",
       "hdr": "limited"
+    },
+    "427190": {
+      "title": "Dead Rising",
+      "hdr": "hackable"
     },
     "428660": {
       "title": "Deliver Us the Moon",
@@ -1213,10 +1109,6 @@
       "title": "Hitman",
       "hdr": "true"
     },
-    "729040": {
-      "title": "Borderlands: Game of the Year Enhanced",
-      "hdr": "hackable"
-    },
     "732620": {
       "title": "Resident Evil 4 (2023)",
       "hdr": "limited"
@@ -1369,10 +1261,6 @@
       "title": "Sword Art Online: Lost Song",
       "hdr": "true"
     },
-    "847370": {
-      "title": "Sunset Overdrive",
-      "hdr": "hackable"
-    },
     "860210": {
       "title": "Return to Nangrim",
       "hdr": "true"
@@ -1427,10 +1315,6 @@
     },
     "901242": {
       "title": "Mass Effect 2",
-      "hdr": "hackable"
-    },
-    "901805": {
-      "title": "Saints Row: The Third",
       "hdr": "hackable"
     },
     "906200": {
@@ -6361,10 +6245,6 @@
       "title": "Nioh 3",
       "hdr": "true"
     },
-    "4200960": {
-      "title": "Thief: The Dark Project Remastered",
-      "hdr": "hackable"
-    },
     "4213570": {
       "title": "Skate Story",
       "hdr": "true"
@@ -6776,14 +6656,6 @@
     "5283790": {
       "title": "007 First Light",
       "hdr": "true"
-    },
-    "5407730": {
-      "title": "Thief: The Dark Project Remastered",
-      "hdr": "hackable"
-    },
-    "5497820": {
-      "title": "Thief: The Dark Project Remastered",
-      "hdr": "hackable"
     }
   }
 }
