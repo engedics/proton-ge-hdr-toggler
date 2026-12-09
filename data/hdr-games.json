@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 671,
+  "source_rows": 670,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -61,20 +61,12 @@
       "title": "Quake",
       "hdr": "hackable"
     },
-    "17460": {
-      "title": "Mass Effect",
-      "hdr": "hackable"
-    },
     "20920": {
       "title": "The Witcher 2: Assassins of Kings",
       "hdr": "hackable"
     },
     "22803": {
       "title": "Assassin's Creed II",
-      "hdr": "hackable"
-    },
-    "24840": {
-      "title": "Medal of Honor: Airborne",
       "hdr": "hackable"
     },
     "24980": {
@@ -1276,6 +1268,10 @@
     "866260": {
       "title": "EreaDrone Simulator",
       "hdr": "true"
+    },
+    "866570": {
+      "title": "System Shock 2: 25th Anniversary Remaster",
+      "hdr": "hackable"
     },
     "867150": {
       "title": "InFlux Redux",
