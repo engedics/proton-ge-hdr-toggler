@@ -1,5 +1,25 @@
 [
   {
+    "version": "11-17-20261210",
+    "date": "2026-12-10",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-17)."
+    ],
+    "catalog_changes": [
+      "Added: Attack on Titan 3 (Steam 4659050; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4659060; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4659070; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4659080; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4766830; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4766840; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4766850; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4766860; HDR: true).",
+      "Added: Attack on Titan 3 (Steam 4766870; HDR: true)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-17"
+  },
+  {
     "version": "11-17-20261209",
     "date": "2026-12-09",
     "paragraphs": [
@@ -109,23 +129,6 @@
       "Added: Saints Row: The Third (Steam 901805; HDR: hackable).",
       "Added: Mass Effect 3 (Steam 1238020; HDR: hackable).",
       "Added: Rayman Legends Retold (Steam 4084710; HDR: true)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-16"
-  },
-  {
-    "version": "11-16-20261203",
-    "date": "2026-12-03",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-16)."
-    ],
-    "catalog_changes": [
-      "Added: Mass Effect 2 (Steam 24980; HDR: hackable).",
-      "Added: Gothic 3 (Steam 39500; HDR: true).",
-      "Added: Mass Effect 2 (Steam 47760; HDR: hackable).",
-      "Added: Mass Effect 2 (Steam 901242; HDR: hackable).",
-      "Added: Mass Effect 2 (Steam 2362420; HDR: hackable).",
-      "Added: Beyond Good & Evil: 20th Anniversary Edition (Steam 2556990; HDR: hackable)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-16"
