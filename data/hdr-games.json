@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 670,
+  "source_rows": 671,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -5957,6 +5957,10 @@
       "title": "Anno 117: Pax Romana",
       "hdr": "true"
     },
+    "3884860": {
+      "title": "The Wolf Among Us Remastered",
+      "hdr": "hackable"
+    },
     "3892270": {
       "title": "Gamble With Your Friends",
       "hdr": "true"
@@ -6677,6 +6681,22 @@
       "title": "Gears of War: E-Day",
       "hdr": "true"
     },
+    "5028890": {
+      "title": "Exodus (2027)",
+      "hdr": "true"
+    },
+    "5028970": {
+      "title": "Exodus (2027)",
+      "hdr": "true"
+    },
+    "5028980": {
+      "title": "Exodus (2027)",
+      "hdr": "true"
+    },
+    "5028990": {
+      "title": "Exodus (2027)",
+      "hdr": "true"
+    },
     "5041150": {
       "title": "Phantom Blade Zero",
       "hdr": "true"
@@ -6684,6 +6704,10 @@
     "5250300": {
       "title": "Valor Mortis",
       "hdr": "true"
+    },
+    "5280090": {
+      "title": "The Wolf Among Us Remastered",
+      "hdr": "hackable"
     },
     "5283790": {
       "title": "007 First Light",

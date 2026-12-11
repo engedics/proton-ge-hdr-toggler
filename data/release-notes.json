@@ -1,5 +1,22 @@
 [
   {
+    "version": "11-17-20261211",
+    "date": "2026-12-11",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-17)."
+    ],
+    "catalog_changes": [
+      "Added: The Wolf Among Us Remastered (Steam 3884860; HDR: hackable).",
+      "Added: Exodus (2027) (Steam 5028890; HDR: true).",
+      "Added: Exodus (2027) (Steam 5028970; HDR: true).",
+      "Added: Exodus (2027) (Steam 5028980; HDR: true).",
+      "Added: Exodus (2027) (Steam 5028990; HDR: true).",
+      "Added: The Wolf Among Us Remastered (Steam 5280090; HDR: hackable)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-17"
+  },
+  {
     "version": "11-17-20261210",
     "date": "2026-12-10",
     "paragraphs": [
@@ -93,44 +110,5 @@
     ],
     "proton_notes": "Changes since GE-Proton11-16.\r\n\r\n## Component Updates\r\n\r\n- Wine updated to Valve's latest bleeding-edge tree (`66fd96e3`). It reverts the service-account change that came with 11-15: services run as the user in session 1 again, as before 11-15.\r\n- DXVK updated to `ac01fcec` (v3.2-24). WebView2 apps no longer render black (for example Tauri-based launchers) (#1084).\r\n- vkd3d-proton updated to v3.2 (`16ff748b`), dxvk-nvapi to `4fc25a58`, vkd3d to `5abedaa2`.\r\n- D7VK updated to upstream `c714cbb7`, which includes upstream mode enumeration, Direct3D 3/5/6 and display mode fixes.\r\n- GE's video playback patches now build on Valve's new source reader drain code instead of GE's own.\r\n\r\n## Controllers\r\n\r\n- SP Football Life 2026: the controller works again after it is turned off and back on (#1089).\r\n\r\n## Wayland and Windowing\r\n\r\n- Wine-Wayland: a fullscreen game that minimizes itself when it loses focus no longer ends up with no window after Alt+Tab; regression from 11-16. Seen with Warhammer Survivors on KDE (#1063).\r\n- Wine-Wayland: Warhammer Survivors no longer shows an old frame for half a second each time you return with Alt+Tab, and swapchains are no longer recreated at every switch (#1050, by Jason Eggleston).\r\n- Wine-Wayland: programs started minimized, or minimized before their first frame, get a window and a task bar entry (#1063, by Jason Eggleston).\r\n- Wine-Wayland: a window leaving fullscreen for a captioned window gets the right size on KWin 5.27, and windows kept fullscreen by a KWin window rule no longer draw in the top-left corner (#1063).\r\n- Wine-Wayland: Ctrl and other non-character keys use the Windows names (\"Ctrl\", \"Enter\", \"Page Up\", \"Num 7\"). Company of Heroes 3 hotkey labels no longer read \"Control_L+KEY\" or scroll (#1076).\r\n- Wine-Wayland: Warframe no longer minimizes itself every time it is restored on GNOME (#975).\r\n- Wine-Wayland: Autodesk Fusion fixes by Ulrieg:\r\n  - the 3D view no longer goes black after a move or resize (#1091)\r\n  - Fusion no longer freezes after its window is restored onto another monitor (#1092)\r\n- X11 on Xwayland: the pointer is no longer trapped in a smaller area after leaving fullscreen or when a panel comes back (#1095, by Vladyslav Karpenko).\r\n\r\n## Video Playback\r\n\r\n- Burnout Paradise Remastered no longer stays on a black screen after its intro videos (#1067, by Alexandre Derumier).\r\n- Max: The Curse of Brotherhood no longer crashes when it starts a video (#1068, by Alexandre Derumier).\r\n- COTTON Reboot! starts past its warning screen and shows its logo movies instead of playing only their sound (#1070, by Alexandre Derumier).\r\n\r\n## Rendering and HDR\r\n\r\n- `WINE_FULLSCREEN_FSR=1` at a lower resolution shows a picture again instead of a black screen (#1081).\r\n- FSR 4: `FSR4_MODEL=int8` now gives the INT8 model on RDNA3 when the WMMA workaround (`DXIL_SPIRV_CONFIG=wmma_rdna3_workaround`) is enabled (#1074). On RDNA4 `int8` still gives the FP8 model.\r\n- Atomfall: the HDR option can be enabled again (#1088, by Damien).\r\n- D7VK: the Peggle Deluxe widescreen fix from 11-16 now only applies to PopCap games (`popcapgame1.exe`), so other DirectDraw games keep D7VK's default back buffer handling (#1056).\r\n- D7VK is loaded even when a game ships its own `ddraw.dll`. GOG's Dungeon Keeper 2, which ships DDrawCompat, opens its window again.\r\n\r\n## Protonfixes\r\n\r\n- The Medium (1293160): no sound after the title screen, including the opening cinematic, when the saved profile came from another prefix or PC (for example through Steam Cloud). A saved audio output that doesn't exist in the prefix is reset to the default device. Picking a device in the game's settings didn't help, because the game doesn't save that choice.\r\n- Warframe (230410): `WAYLANDDRV_FOCUS_LOSS=0` is set automatically on Wine-Wayland (#975).\r\n\r\n## Other Changes\r\n\r\n- World of Warcraft no longer crashes randomly; regression from 11-16 (#1087).\r\n- Ubisoft Connect closes after the game exits when a game is started with `uplay://launch/<id>`, as Lutris does.\r\n- File dialogs:\r\n  - the view mode is kept, and the view buttons in the toolbar work (#1069)\r\n  - the right-click menu on empty space works and adds ascending and descending sorting\r\n  - the sort order is remembered per folder (#1085)\r\n  - all by Vladyslav Karpenko\r\n- Sword Art Online: Hollow Realization Deluxe Edition gets a CPU count limit, and three more games use Valve's OPWR workaround (both from upstream Proton).\r\n",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-17"
-  },
-  {
-    "version": "11-16-20261205",
-    "date": "2026-12-05",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-16)."
-    ],
-    "catalog_changes": [
-      "Added: Saints Row: The Third (Steam 55230; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55380; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55381; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55382; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55385; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55386; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55387; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55388; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55389; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55390; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55391; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55392; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55393; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55394; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55395; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55396; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55397; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55398; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55399; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 55400; HDR: hackable).",
-      "Added: Saints Row IV (Steam 206420; HDR: hackable).",
-      "Added: Saints Row IV (Steam 238302; HDR: hackable).",
-      "Added: Saints Row IV (Steam 247307; HDR: hackable).",
-      "Added: Saints Row: Gat out of Hell (Steam 301910; HDR: hackable).",
-      "Added: Saints Row IV (Steam 314580; HDR: hackable).",
-      "Added: Saints Row: The Third (Steam 901805; HDR: hackable).",
-      "Added: Mass Effect 3 (Steam 1238020; HDR: hackable).",
-      "Added: Rayman Legends Retold (Steam 4084710; HDR: true)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-16"
   }
 ]
