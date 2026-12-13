@@ -1,5 +1,18 @@
 [
   {
+    "version": "11-18-20261213",
+    "date": "2026-12-13",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-18)."
+    ],
+    "catalog_changes": [
+      "Added: City of Heroes (Steam 29500; HDR: hackable).",
+      "Added: The Walking Dead: The Telltale Definitive Series (Steam 1449690; HDR: hackable)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-18"
+  },
+  {
     "version": "11-18-20261211",
     "date": "2026-12-12",
     "paragraphs": [
@@ -58,51 +71,6 @@
       "Removed: Mass Effect (Steam 17460; HDR was hackable).",
       "Removed: Medal of Honor: Airborne (Steam 24840; HDR was hackable).",
       "Added: System Shock 2: 25th Anniversary Remaster (Steam 866570; HDR: hackable)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-17"
-  },
-  {
-    "version": "11-17-20261207",
-    "date": "2026-12-07",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-17)."
-    ],
-    "catalog_changes": [
-      "Removed: Mirror's Edge (Steam 17410; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55230; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55380; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55381; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55382; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55385; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55386; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55387; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55388; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55389; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55390; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55391; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55392; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55393; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55394; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55395; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55396; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55397; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55398; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55399; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 55400; HDR was hackable).",
-      "Removed: Saints Row IV (Steam 206420; HDR was hackable).",
-      "Removed: Deus Ex: Human Revolution - Director's Cut (Steam 238010; HDR was hackable).",
-      "Removed: Saints Row IV (Steam 238302; HDR was hackable).",
-      "Removed: Saints Row IV (Steam 247307; HDR was hackable).",
-      "Removed: Saints Row: Gat out of Hell (Steam 301910; HDR was hackable).",
-      "Removed: Saints Row IV (Steam 314580; HDR was hackable).",
-      "Added: Dead Rising (Steam 427190; HDR: hackable).",
-      "Removed: Borderlands: Game of the Year Enhanced (Steam 729040; HDR was hackable).",
-      "Removed: Sunset Overdrive (Steam 847370; HDR was hackable).",
-      "Removed: Saints Row: The Third (Steam 901805; HDR was hackable).",
-      "Removed: Thief: The Dark Project Remastered (Steam 4200960; HDR was hackable).",
-      "Removed: Thief: The Dark Project Remastered (Steam 5407730; HDR was hackable).",
-      "Removed: Thief: The Dark Project Remastered (Steam 5497820; HDR was hackable)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-17"
