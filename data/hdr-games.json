@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 673,
+  "source_rows": 674,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -1560,6 +1560,10 @@
     "961440": {
       "title": "Resident Evil 2 (2019)",
       "hdr": "limited"
+    },
+    "962630": {
+      "title": "Transient",
+      "hdr": "true"
     },
     "976310": {
       "title": "Mortal Kombat 11",
