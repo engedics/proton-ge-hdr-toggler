@@ -1,5 +1,18 @@
 [
   {
+    "version": "11-19-20261216",
+    "date": "2026-12-16",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-19)."
+    ],
+    "catalog_changes": [
+      "Renamed: BioShock Remastered → BioShock: Legacy Edition (Steam 409710).",
+      "Added: Reanimal (Steam 4733910; HDR: true)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
+  },
+  {
     "version": "11-19-20261214",
     "date": "2026-12-14",
     "paragraphs": [
@@ -49,26 +62,6 @@
       "Added: Exodus (2027) (Steam 5028980; HDR: true).",
       "Added: Exodus (2027) (Steam 5028990; HDR: true).",
       "Added: The Wolf Among Us Remastered (Steam 5280090; HDR: hackable)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-17"
-  },
-  {
-    "version": "11-17-20261210",
-    "date": "2026-12-10",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-17)."
-    ],
-    "catalog_changes": [
-      "Added: Attack on Titan 3 (Steam 4659050; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4659060; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4659070; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4659080; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4766830; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4766840; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4766850; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4766860; HDR: true).",
-      "Added: Attack on Titan 3 (Steam 4766870; HDR: true)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-17"
