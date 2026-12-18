@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 674,
+  "source_rows": 676,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -2252,6 +2252,10 @@
     "1291340": {
       "title": "Townscaper",
       "hdr": "hackable"
+    },
+    "1292180": {
+      "title": "Krush Kill 'N Destroy 2: Krossfire",
+      "hdr": "limited"
     },
     "1293160": {
       "title": "The Medium",
@@ -6343,6 +6347,10 @@
     },
     "4225980": {
       "title": "Trails in the Sky 2nd Chapter",
+      "hdr": "true"
+    },
+    "4231510": {
+      "title": "The Simpsons: Hit & Run (2027)",
       "hdr": "true"
     },
     "4260840": {
