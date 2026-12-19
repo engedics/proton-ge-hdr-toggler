@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 676,
+  "source_rows": 694,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -53,12 +53,20 @@
       "title": "Medieval II: Total War",
       "hdr": "hackable"
     },
+    "8870": {
+      "title": "BioShock Infinite",
+      "hdr": "hackable"
+    },
     "9030": {
       "title": "Quake",
       "hdr": "hackable"
     },
     "9040": {
       "title": "Quake",
+      "hdr": "hackable"
+    },
+    "17410": {
+      "title": "Mirror's Edge",
       "hdr": "hackable"
     },
     "20920": {
@@ -161,6 +169,22 @@
       "title": "Assassin's Creed III",
       "hdr": "hackable"
     },
+    "214930": {
+      "title": "BioShock Infinite",
+      "hdr": "hackable"
+    },
+    "214931": {
+      "title": "BioShock Infinite",
+      "hdr": "hackable"
+    },
+    "214932": {
+      "title": "BioShock Infinite",
+      "hdr": "hackable"
+    },
+    "214933": {
+      "title": "BioShock Infinite",
+      "hdr": "hackable"
+    },
     "225260": {
       "title": "Brütal Legend",
       "hdr": "hackable"
@@ -175,6 +199,14 @@
     },
     "228460": {
       "title": "The Witcher 2: Assassins of Kings",
+      "hdr": "hackable"
+    },
+    "235210": {
+      "title": "Strider (2014)",
+      "hdr": "hackable"
+    },
+    "235460": {
+      "title": "Metal Gear Rising: Revengeance",
       "hdr": "hackable"
     },
     "236390": {
@@ -261,6 +293,18 @@
       "title": "TerraTech",
       "hdr": "true"
     },
+    "286690": {
+      "title": "Metro 2033 Redux",
+      "hdr": "hackable"
+    },
+    "287390": {
+      "title": "Metro: Last Light Redux",
+      "hdr": "hackable"
+    },
+    "289690": {
+      "title": "Lara Croft and the Temple of Osiris",
+      "hdr": "hackable"
+    },
     "289880": {
       "title": "Borderlands: The Pre-Sequel",
       "hdr": "hackable"
@@ -319,6 +363,26 @@
     },
     "317040": {
       "title": "Strife",
+      "hdr": "hackable"
+    },
+    "318870": {
+      "title": "Lara Croft and the Temple of Osiris",
+      "hdr": "hackable"
+    },
+    "318871": {
+      "title": "Lara Croft and the Temple of Osiris",
+      "hdr": "hackable"
+    },
+    "318872": {
+      "title": "Lara Croft and the Temple of Osiris",
+      "hdr": "hackable"
+    },
+    "318874": {
+      "title": "Lara Croft and the Temple of Osiris",
+      "hdr": "hackable"
+    },
+    "318875": {
+      "title": "Lara Croft and the Temple of Osiris",
       "hdr": "hackable"
     },
     "319090": {
@@ -508,6 +572,10 @@
     "402710": {
       "title": "Osiris: New Dawn",
       "hdr": "true"
+    },
+    "403640": {
+      "title": "Dishonored 2",
+      "hdr": "hackable"
     },
     "404540": {
       "title": "Nex Machina",
@@ -825,6 +893,10 @@
       "title": "Serious Sam Fusion",
       "hdr": "hackable"
     },
+    "570940": {
+      "title": "Dark Souls Remastered",
+      "hdr": "hackable"
+    },
     "572600": {
       "title": "For Honor",
       "hdr": "true"
@@ -949,6 +1021,10 @@
       "title": "Throne of Lies",
       "hdr": "true"
     },
+    "596060": {
+      "title": "Dishonored 2",
+      "hdr": "hackable"
+    },
     "598020": {
       "title": "Mafia III",
       "hdr": "hackable"
@@ -977,6 +1053,10 @@
       "title": "Routine",
       "hdr": "hackable"
     },
+    "609320": {
+      "title": "FAR: Lone Sails",
+      "hdr": "hackable"
+    },
     "609380": {
       "title": "Prey (2017)",
       "hdr": "hackable"
@@ -987,6 +1067,10 @@
     },
     "612560": {
       "title": "Serious Sam Fusion",
+      "hdr": "hackable"
+    },
+    "614570": {
+      "title": "Dishonored: Death of the Outsider",
       "hdr": "hackable"
     },
     "619910": {
@@ -1253,9 +1337,21 @@
       "title": "The Talos Principle 2",
       "hdr": "true"
     },
+    "837840": {
+      "title": "FAR: Lone Sails",
+      "hdr": "hackable"
+    },
+    "837841": {
+      "title": "FAR: Lone Sails",
+      "hdr": "hackable"
+    },
     "840720": {
       "title": "Sword Art Online: Lost Song",
       "hdr": "true"
+    },
+    "847370": {
+      "title": "Sunset Overdrive",
+      "hdr": "hackable"
     },
     "860210": {
       "title": "Return to Nangrim",
@@ -1816,6 +1912,10 @@
     "1111210": {
       "title": "The Backrooms Game",
       "hdr": "true"
+    },
+    "1113560": {
+      "title": "NieR Replicant",
+      "hdr": "hackable"
     },
     "1114290": {
       "title": "Windjammers 2",
@@ -2445,6 +2545,10 @@
       "title": "Arcade Paradise",
       "hdr": "true"
     },
+    "1390550": {
+      "title": "FAR: Lone Sails",
+      "hdr": "hackable"
+    },
     "1393160": {
       "title": "Mass Effect Legendary Edition",
       "hdr": "true"
@@ -2484,6 +2588,10 @@
     "1430610": {
       "title": "Deep Rock Galactic",
       "hdr": "limited"
+    },
+    "1436700": {
+      "title": "Trine 5: A Clockwork Conspiracy",
+      "hdr": "hackable"
     },
     "1436920": {
       "title": "Tandem: A Tale of Shadows",
@@ -2588,6 +2696,10 @@
     "1449110": {
       "title": "The Outer Worlds 2",
       "hdr": "true"
+    },
+    "1449320": {
+      "title": "Alfred Hitchcock: Vertigo",
+      "hdr": "hackable"
     },
     "1449560": {
       "title": "Metro Exodus Enhanced Edition",
@@ -2789,6 +2901,10 @@
       "title": "The Devil in Me",
       "hdr": "true"
     },
+    "1570010": {
+      "title": "FAR: Changing Tides",
+      "hdr": "hackable"
+    },
     "1571390": {
       "title": "Life Is Strange: True Colors",
       "hdr": "true"
@@ -2927,6 +3043,10 @@
     },
     "1681430": {
       "title": "RoboCop: Rogue City",
+      "hdr": "hackable"
+    },
+    "1684390": {
+      "title": "FAR: Changing Tides",
       "hdr": "hackable"
     },
     "1687950": {
@@ -4556,6 +4676,10 @@
     "2750080": {
       "title": "The Settlers: New Allies",
       "hdr": "true"
+    },
+    "2751000": {
+      "title": "Prince of Persia: The Lost Crown",
+      "hdr": "hackable"
     },
     "2751140": {
       "title": "F1 24",
@@ -6261,6 +6385,10 @@
       "title": "Nioh 3",
       "hdr": "true"
     },
+    "4200960": {
+      "title": "Thief: The Dark Project Remastered",
+      "hdr": "hackable"
+    },
     "4213570": {
       "title": "Skate Story",
       "hdr": "true"
@@ -6736,6 +6864,14 @@
     "5283790": {
       "title": "007 First Light",
       "hdr": "true"
+    },
+    "5407730": {
+      "title": "Thief: The Dark Project Remastered",
+      "hdr": "hackable"
+    },
+    "5497820": {
+      "title": "Thief: The Dark Project Remastered",
+      "hdr": "hackable"
     }
   }
 }
