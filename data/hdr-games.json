@@ -2233,10 +2233,6 @@
       "title": "Elden Ring",
       "hdr": "true"
     },
-    "1249820": {
-      "title": "Crush Zone: Demolition Derby",
-      "hdr": "always on"
-    },
     "1249970": {
       "title": "Test Drive Unlimited Solar Crown",
       "hdr": "true"
@@ -5509,6 +5505,10 @@
       "title": "Hozy",
       "hdr": "hackable"
     },
+    "3333850": {
+      "title": "Arkheron",
+      "hdr": "true"
+    },
     "3335310": {
       "title": "Remothered: Red Nun's Legacy",
       "hdr": "true"
@@ -6888,6 +6888,14 @@
     "5497820": {
       "title": "Thief: The Dark Project Remastered",
       "hdr": "hackable"
+    },
+    "5857750": {
+      "title": "Resident Evil Requiem",
+      "hdr": "true"
+    },
+    "5857780": {
+      "title": "Resident Evil Requiem",
+      "hdr": "true"
     }
   }
 }
