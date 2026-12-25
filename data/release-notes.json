@@ -1,5 +1,20 @@
 [
   {
+    "version": "11-19-20261225",
+    "date": "2026-12-25",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-19)."
+    ],
+    "catalog_changes": [
+      "Added: 007 First Light (Steam 3986520; HDR: true).",
+      "Added: 007 First Light (Steam 4626160; HDR: true).",
+      "Added: Battlefield 6 (Steam 4888270; HDR: true).",
+      "Added: 007 First Light (Steam 5796940; HDR: true)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
+  },
+  {
     "version": "11-19-20261224",
     "date": "2026-12-24",
     "paragraphs": [
@@ -83,19 +98,6 @@
     "catalog_changes": [
       "Added: Krush Kill 'N Destroy 2: Krossfire (Steam 1292180; HDR: limited).",
       "Added: The Simpsons: Hit & Run (2027) (Steam 4231510; HDR: true)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
-  },
-  {
-    "version": "11-19-20261216",
-    "date": "2026-12-16",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-19)."
-    ],
-    "catalog_changes": [
-      "Renamed: BioShock Remastered → BioShock: Legacy Edition (Steam 409710).",
-      "Added: Reanimal (Steam 4733910; HDR: true)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
