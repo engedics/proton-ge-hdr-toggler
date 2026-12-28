@@ -1,5 +1,27 @@
 [
   {
+    "version": "11-20-20261228",
+    "date": "2026-12-28",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-20)."
+    ],
+    "catalog_changes": [
+      "Added: Hot Wheels: Infinite Rush (Steam 2821390; HDR: true).",
+      "Added: The Sinking City 2 (Steam 4265440; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715480; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715490; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715500; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715510; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715520; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715530; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715540; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4715550; HDR: true).",
+      "Added: Hot Wheels: Infinite Rush (Steam 4795590; HDR: true)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-20"
+  },
+  {
     "version": "11-20-20261225",
     "date": "2026-12-26",
     "paragraphs": [
@@ -52,51 +74,6 @@
       "Added: Remothered: Red Nun's Legacy (Steam 5312420; HDR: true).",
       "Added: Remothered: Red Nun's Legacy (Steam 5312450; HDR: true).",
       "Added: Remothered: Red Nun's Legacy (Steam 5312670; HDR: true)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
-  },
-  {
-    "version": "11-19-20261219",
-    "date": "2026-12-19",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-19)."
-    ],
-    "catalog_changes": [
-      "Added: BioShock Infinite (Steam 8870; HDR: hackable).",
-      "Added: Mirror's Edge (Steam 17410; HDR: hackable).",
-      "Added: BioShock Infinite (Steam 214930; HDR: hackable).",
-      "Added: BioShock Infinite (Steam 214931; HDR: hackable).",
-      "Added: BioShock Infinite (Steam 214932; HDR: hackable).",
-      "Added: BioShock Infinite (Steam 214933; HDR: hackable).",
-      "Added: Strider (2014) (Steam 235210; HDR: hackable).",
-      "Added: Metal Gear Rising: Revengeance (Steam 235460; HDR: hackable).",
-      "Added: Metro 2033 Redux (Steam 286690; HDR: hackable).",
-      "Added: Metro: Last Light Redux (Steam 287390; HDR: hackable).",
-      "Added: Lara Croft and the Temple of Osiris (Steam 289690; HDR: hackable).",
-      "Added: Lara Croft and the Temple of Osiris (Steam 318870; HDR: hackable).",
-      "Added: Lara Croft and the Temple of Osiris (Steam 318871; HDR: hackable).",
-      "Added: Lara Croft and the Temple of Osiris (Steam 318872; HDR: hackable).",
-      "Added: Lara Croft and the Temple of Osiris (Steam 318874; HDR: hackable).",
-      "Added: Lara Croft and the Temple of Osiris (Steam 318875; HDR: hackable).",
-      "Added: Dishonored 2 (Steam 403640; HDR: hackable).",
-      "Added: Dark Souls Remastered (Steam 570940; HDR: hackable).",
-      "Added: Dishonored 2 (Steam 596060; HDR: hackable).",
-      "Added: FAR: Lone Sails (Steam 609320; HDR: hackable).",
-      "Added: Dishonored: Death of the Outsider (Steam 614570; HDR: hackable).",
-      "Added: FAR: Lone Sails (Steam 837840; HDR: hackable).",
-      "Added: FAR: Lone Sails (Steam 837841; HDR: hackable).",
-      "Added: Sunset Overdrive (Steam 847370; HDR: hackable).",
-      "Added: NieR Replicant (Steam 1113560; HDR: hackable).",
-      "Added: FAR: Lone Sails (Steam 1390550; HDR: hackable).",
-      "Added: Trine 5: A Clockwork Conspiracy (Steam 1436700; HDR: hackable).",
-      "Added: Alfred Hitchcock: Vertigo (Steam 1449320; HDR: hackable).",
-      "Added: FAR: Changing Tides (Steam 1570010; HDR: hackable).",
-      "Added: FAR: Changing Tides (Steam 1684390; HDR: hackable).",
-      "Added: Prince of Persia: The Lost Crown (Steam 2751000; HDR: hackable).",
-      "Added: Thief: The Dark Project Remastered (Steam 4200960; HDR: hackable).",
-      "Added: Thief: The Dark Project Remastered (Steam 5407730; HDR: hackable).",
-      "Added: Thief: The Dark Project Remastered (Steam 5497820; HDR: hackable)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"

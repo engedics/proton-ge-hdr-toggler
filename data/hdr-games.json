@@ -3,7 +3,7 @@
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_high_dynamic_range_display_(HDR)",
   "license": "CC-BY-NC-SA-3.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
-  "source_rows": 695,
+  "source_rows": 696,
   "games": {
     "1520": {
       "title": "DEFCON",
@@ -4725,6 +4725,10 @@
       "title": "Screamer (2026)",
       "hdr": "true"
     },
+    "2821390": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
     "2821610": {
       "title": "Echoes of the End",
       "hdr": "true"
@@ -6501,6 +6505,10 @@
       "title": "The Sinking City 2",
       "hdr": "true"
     },
+    "4265440": {
+      "title": "The Sinking City 2",
+      "hdr": "true"
+    },
     "4265460": {
       "title": "The Sinking City 2",
       "hdr": "true"
@@ -6781,6 +6789,38 @@
       "title": "007 First Light",
       "hdr": "true"
     },
+    "4715480": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
+    "4715490": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
+    "4715500": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
+    "4715510": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
+    "4715520": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
+    "4715530": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
+    "4715540": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
+    "4715550": {
+      "title": "Hot Wheels: Infinite Rush",
+      "hdr": "true"
+    },
     "4733900": {
       "title": "Reanimal",
       "hdr": "true"
@@ -6827,6 +6867,10 @@
     },
     "4783050": {
       "title": "Crimson Desert",
+      "hdr": "true"
+    },
+    "4795590": {
+      "title": "Hot Wheels: Infinite Rush",
       "hdr": "true"
     },
     "4888270": {
