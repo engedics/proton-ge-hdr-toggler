@@ -1,5 +1,18 @@
 [
   {
+    "version": "11-20-20261230",
+    "date": "2026-12-30",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-20)."
+    ],
+    "catalog_changes": [
+      "Added: Control (Steam 1538740; HDR: true).",
+      "Added: Control (Steam 1538741; HDR: true)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-20"
+  },
+  {
     "version": "11-20-20261228",
     "date": "2026-12-28",
     "paragraphs": [
@@ -59,21 +72,6 @@
       "Added: Arkheron (Steam 3333850; HDR: true).",
       "Added: Resident Evil Requiem (Steam 5857750; HDR: true).",
       "Added: Resident Evil Requiem (Steam 5857780; HDR: true)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
-  },
-  {
-    "version": "11-19-20261221",
-    "date": "2026-12-21",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-19)."
-    ],
-    "catalog_changes": [
-      "Added: Remothered: Red Nun's Legacy (Steam 3335310; HDR: true).",
-      "Added: Remothered: Red Nun's Legacy (Steam 5312420; HDR: true).",
-      "Added: Remothered: Red Nun's Legacy (Steam 5312450; HDR: true).",
-      "Added: Remothered: Red Nun's Legacy (Steam 5312670; HDR: true)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
