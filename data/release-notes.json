@@ -1,5 +1,17 @@
 [
   {
+    "version": "11-20-20270101",
+    "date": "2027-01-01",
+    "paragraphs": [
+      "Proton-GE unchanged (GE-Proton11-20)."
+    ],
+    "catalog_changes": [
+      "Added: Assetto Corsa Rally (Steam 3917090; HDR: true)."
+    ],
+    "proton_notes": "",
+    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-20"
+  },
+  {
     "version": "11-20-20261230",
     "date": "2026-12-30",
     "paragraphs": [
@@ -57,21 +69,6 @@
       "Added: 007 First Light (Steam 4626160; HDR: true).",
       "Added: Battlefield 6 (Steam 4888270; HDR: true).",
       "Added: 007 First Light (Steam 5796940; HDR: true)."
-    ],
-    "proton_notes": "",
-    "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
-  },
-  {
-    "version": "11-19-20261224",
-    "date": "2026-12-24",
-    "paragraphs": [
-      "Proton-GE unchanged (GE-Proton11-19)."
-    ],
-    "catalog_changes": [
-      "Removed: Crush Zone: Demolition Derby (Steam 1249820; HDR was always on).",
-      "Added: Arkheron (Steam 3333850; HDR: true).",
-      "Added: Resident Evil Requiem (Steam 5857750; HDR: true).",
-      "Added: Resident Evil Requiem (Steam 5857780; HDR: true)."
     ],
     "proton_notes": "",
     "url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/tag/GE-Proton11-19"
